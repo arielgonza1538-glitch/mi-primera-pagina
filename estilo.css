@@ -1,0 +1,21 @@
+h1{
+    color:blue;
+    text-align:center;}
+    p{ color:brown;
+    font-size: 18px;}
+    .destacado{
+        background:yellow;
+        font-weight:bold;
+        padding: 15px;
+        border:2px solid black;
+        margin: 20px; }
+        ul{display:flex;
+        gap:20px;
+    justify-content:center;
+align-items:center;}
+@media (max-width: 600px){
+    ul{
+        flex-direction: column;
+    }
+}
+    

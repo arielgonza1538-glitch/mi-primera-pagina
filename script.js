@@ -32,6 +32,7 @@ let elemento = document.getElementById("mensaje");
 elemento.textContent = "el texto cambio con javascrpt";
 
 let button = document.getElementById("button");
+
 button.addEventListener("click", function(){
     console.log("¡me clickeaste!");
 })
